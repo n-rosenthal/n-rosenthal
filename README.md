@@ -18,7 +18,7 @@ Estudante de Ciência da Computação na UFRGS, com formatura prevista para 2028
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**sala-de-leitura**](https://github.com/n-rosenthal/sala-de-leitura) | Sistema de gestão de acervo e empréstimos de uma biblioteca comunitária: API REST com autenticação por JWT em cookies HttpOnly, painel web, testes e CI | Django, DRF, PostgreSQL, Next.js, TypeScript, Docker |
+| [**sala-de-leitura**](https://github.com/n-rosenthal/sala-de-leitura) | Sistema web de gestão de uma sala de leitura (associados, livros, empréstimos e devoluções): API REST com autenticação por JWT em cookies HttpOnly, interface web, testes e CI | Django, DRF, PostgreSQL, Next.js, TypeScript, Docker |
 | [**arxiv-ogbn-topic-modeling**](https://github.com/n-rosenthal/arxiv-ogbn-topic-modeling) | Trabalho final de PLN: modelagem de tópicos sobre 168.663 artigos do arXiv | Python, scikit-learn |
 | [**arxiv-citation-graph**](https://github.com/n-rosenthal/arxiv-citation-graph) | Classificação de área de artigos do arXiv com redes neurais em grafos (GCN, GraphSAGE, GAT) comparadas a baselines TF-IDF | Python, PyTorch Geometric, SQLAlchemy |
 | [**simple-languages**](https://github.com/n-rosenthal/simple-languages) | Linguagem `S`: scanner, verificador de tipos, avaliador, front-end WASM e compilador para máquina de pilha | Rust |
