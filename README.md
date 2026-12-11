@@ -1,50 +1,44 @@
 # hello, i'm `nícolas rosenthal`
 
-computer science undergraduate @ [ufrgs](https://www.inf.ufrgs.br/site/) (6th semester).
+Computer science undergraduate @ [UFRGS](https://www.inf.ufrgs.br/site/), graduating in 2028.
 
-I am currently focused on building a strong foundation in software engineering,
-with particular interest in back-end development and artificial intelligence.
-My projects aim to combine solid engineering practices with practical problem-solving.
+I am building a strong foundation in software engineering, with a particular interest in back-end development and artificial intelligence. Beyond applied work, I enjoy more theoretical topics: compilers and programming languages, type systems and formal methods, category theory, and computational biology.
 
-Beyond applied development, I also enjoy studying more theoretical topics such as
-compiler theory and programming languages, category theory, and computational biology.
-
-reach me at: nicolas.dalcorso@inf.ufrgs.br
+Based in Porto Alegre, Brazil. Reach me at **rdalcorso.nicolas@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/dalcorso-nicolas).
 
 ---
 
 # olá, eu sou `nícolas rosenthal`
-Sou estudante de Ciência da Computação na UFRGS (6º semestre), com interesse em desenvolvimento back-end, engenharia de software e inteligência artificial.
 
-Atualmente, meu foco é construir projetos práticos que consolidem fundamentos
-como modelagem de dados, APIs REST, arquitetura de software, testes e boas práticas de desenvolvimento. Tenho especial interesse em sistemas bem estruturados, automação e aplicações com impacto social ou acadêmico.
-
-Além do desenvolvimento aplicado, também estudo temas mais teóricos da computação, como teoria de compiladores e de linguagens de programação, teoria das categorias e biologia computacional.
+Estudante de Ciência da Computação na UFRGS, com formatura prevista para 2028. Tenho interesse em desenvolvimento back-end, engenharia de software e inteligência artificial, e também em temas mais teóricos: compiladores e linguagens de programação, sistemas de tipos e métodos formais, teoria das categorias e biologia computacional.
 
 ---
+
+## `projects`
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [**sala-de-leitura**](https://github.com/n-rosenthal/sala-de-leitura) | Sistema web de gestão de uma sala de leitura (associados, livros, empréstimos e devoluções): API REST com autenticação por JWT em cookies HttpOnly, interface web, testes e CI | Django, DRF, PostgreSQL, Next.js, TypeScript, Docker |
+| [**arxiv-ogbn-topic-modeling**](https://github.com/n-rosenthal/arxiv-ogbn-topic-modeling) | Trabalho final de PLN: modelagem de tópicos sobre 168.663 artigos do arXiv | Python, scikit-learn |
+| [**arxiv-citation-graph**](https://github.com/n-rosenthal/arxiv-citation-graph) | Classificação de área de artigos do arXiv com redes neurais em grafos (GCN, GraphSAGE, GAT) comparadas a baselines TF-IDF | Python, PyTorch Geometric, SQLAlchemy |
+| [**simple-languages**](https://github.com/n-rosenthal/simple-languages) | Linguagem `S`: scanner, verificador de tipos, avaliador, front-end WASM e compilador para máquina de pilha | Rust |
+| [**L2**](https://github.com/n-rosenthal/L2) | Inferência estática de tipos e avaliação para uma extensão do cálculo lambda tipado com construções imperativas | OCaml |
+| [**orgparser**](https://github.com/n-rosenthal/orgparser) | Leitura de um vault do org-roam para SQLite, com ponte JSON-RPC para o Emacs | Python, Emacs Lisp |
+| [**study-vault**](https://github.com/n-rosenthal/study-vault) | Minhas notas de estudo em org-mode e o pipeline que as publica em [n-rosenthal.github.io](https://n-rosenthal.github.io) | Emacs Lisp, org-mode |
+
+Outros: [cgvis-trabalho-final](https://github.com/n-rosenthal/cgvis-trabalho-final) (jogo 3D em C++ e OpenGL, trabalho final de Computação Gráfica) e [my-emacs-config](https://github.com/n-rosenthal/my-emacs-config) (minha configuração do Emacs).
+
+### `Emacs` + `org-mode`
+
+Desde 2024, o Emacs com org-mode é o meu ambiente principal para notas, estudo e programação literária. O [pkm-with-emacs-and-orgmode](https://github.com/n-rosenthal/pkm-with-emacs-and-orgmode) reúne os sub-projetos que nasceram desse fluxo: um *parser* para documentos Org, busca semântica sobre as notas e geração de documentos a partir de mídias não textuais.
+
+---
+
 ## `tech`
 
-Minha fluência nas tecnologias abaixo varia, mas estas são as linguagens e ferramentas que venho utilizando para desenvolver meus projetos:
+Minha fluência varia, mas estas são as linguagens e ferramentas que uso nos projetos:
 
-- **Programming:** C, C++, Java, Python, TypeScript / JavaScript, OCaml, Rust
+- **Linguagens:** C, C++, Java, Python, TypeScript / JavaScript, OCaml, Rust
 - **Back-end:** SQL (PostgreSQL, MySQL), Django, Flask
 - **Front-end:** HTML, CSS, Next.js
-- **Outros:** Git, Docker (básico), Linux, Microsoft Office
-
----
-## `projects`
-### Projetos em Ciência de Dados
-#### Processo de Ciência de Dados
-[#TODO]
-
-#### Classificação de Artigos Científicos a partir de Redes Neurais Baseadas em Grafos
-[#TODO]
-
-#### Projetos em Semântica Formal, Linguagens de Programação e Compiladores
-[#TODO]
-
-### `Emacs` $+$ `Org-Mode`: processamento de linguagem natural, aprendizado de máquina, *graph neural networks*
-Durante os dois últimos anos (2024-2026), Emacs se tornou o meu editor de documentos preferido, substituindo as tentivas anteriores com Obsidian, Notion etc. As vantagens de Emacs instrumentalizado com Org-Mode são inúmeras e são facilmente descobertas pela Web. O projecto [[pkm...]] descreve uma série de sub-projetos desenvolvidos e agrupados durante os últimos anos:
-- um pequeno *parser* para documentos Org (que permite a elaboração de uma Árvore de Sintaxe Concreta a partir de um documento Org, bem como escrever novos elementos e documentos inteiros considerando a AST definida).
-- integração de uma base de documentos Org com um banco de dados vetorial para implementação de busca semântica, *retrieval-augmented generation (RAG), bem como outros estudos na intersecção entre Processamento de Linguagem Natural e Aprendizado de Máquina.
-- *media logging* ou *registering* automatizado, extração, armazenamento e geração aumentada de documentos a partir de mídias não-textuais;
+- **Outros:** Git, Docker (básico), Linux
